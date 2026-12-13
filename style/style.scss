@@ -181,31 +181,31 @@ body > main,
 }
 
 .shape--circle {
-  top: 8%;
-  left: 48%;
-  width: clamp(7rem, 13vw, 13rem);
+  top: 7%;
+  right: 8%;
+  width: clamp(10rem, 19vw, 19rem);
   aspect-ratio: 1;
-  border: clamp(0.45rem, 0.9vw, 0.8rem) solid $colour-cyan;
+  border: clamp(0.55rem, 1vw, 1rem) solid $colour-cyan;
   border-radius: 50%;
   animation: drift-circle 52s ease-in-out infinite alternate;
 }
 
 .shape--ring {
-  top: 42%;
-  left: 8%;
-  width: clamp(5rem, 9vw, 8.5rem);
+  bottom: 7%;
+  left: 12%;
+  width: clamp(8rem, 15vw, 15rem);
   aspect-ratio: 1;
-  border: clamp(0.55rem, 1vw, 1rem) solid $colour-acid-green;
+  border: clamp(0.65rem, 1.1vw, 1.15rem) solid $colour-acid-green;
   border-radius: 42% 58% 66% 34% / 48% 35% 65% 52%;
   animation: drift-ring 58s ease-in-out infinite alternate;
 }
 
 .shape--capsule {
-  top: 24%;
-  left: 48%;
-  width: clamp(2.75rem, 5vw, 4.75rem);
-  height: clamp(6rem, 12vw, 10rem);
-  border: clamp(0.35rem, 0.6vw, 0.55rem) solid $colour-safety-yellow;
+  top: 38%;
+  right: 18%;
+  width: clamp(4.5rem, 8vw, 8rem);
+  height: clamp(9rem, 18vw, 16rem);
+  border: clamp(0.45rem, 0.7vw, 0.65rem) solid $colour-safety-yellow;
   border-radius: 999px;
   transform: rotate(28deg);
   animation: drift-capsule 50s ease-in-out infinite alternate;
